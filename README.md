@@ -26,8 +26,8 @@ By the end of this material, you will be able to:
 
 | File | Type | Description |
 |------|------|-------------|
-| `Intro_numerical_analysis_using_numpy.ipynb` | Notebook | Main lesson - covers array creation, operations, slicing, broadcasting, and an OLS prediction example |
-| `assets/homeworks/m110_hw1_numpy.ipynb` | Notebook | Practice exercises covering Parts 1-4 of the main lesson |
+| `01_intro_numerical_analysis_using_numpy.ipynb` | Notebook | Main lesson - covers array creation, operations, slicing, broadcasting, and an OLS prediction example |
+| `assets/homeworks/intro_numerical_analysis_using_numpy_homework.ipynb` | Notebook | Practice exercises covering Parts 1-4 of the main lesson |
 | `assets/data/df_google.csv` | CSV | Google daily stock prices (open, high, low, close, volume) for 2018 |
 | `assets/data/df_apple.csv` | CSV | Apple daily stock prices (open, high, low, close, volume) for 2018 |
 | `assets/data/storage.csv` | CSV | Two-column dataset used for array operation examples |
@@ -44,7 +44,7 @@ By the end of this material, you will be able to:
   Install dependencies (requirements.txt)
       |
       v
-  Open Intro_numerical_analysis_using_numpy.ipynb
+  Open 01_intro_numerical_analysis_using_numpy.ipynb
       |
       +---> Part 1: Array Creation (1D, 2D, special arrays)
       |
@@ -58,7 +58,7 @@ By the end of this material, you will be able to:
       +---> Part 3: Wrap-Up and Next Steps
       |
       v
-  Complete assets/homeworks/m110_hw1_numpy.ipynb
+  Complete assets/homeworks/intro_numerical_analysis_using_numpy_homework.ipynb
 ```
 
 ---
@@ -93,7 +93,7 @@ pip install -r requirements.txt
 jupyter lab
 
 # 4. Open the main notebook
-#    Intro_numerical_analysis_using_numpy.ipynb
+#    01_intro_numerical_analysis_using_numpy.ipynb
 
 # 5. Run all cells from top to bottom:
 #    Kernel --> Restart Kernel and Run all Cells
@@ -131,7 +131,7 @@ jupyter lab
 
 ## Credits and Acknowledgements
 
-Notebook structure and exercises adapted from the Data-X program at UC Berkeley. Stock data (`df_google.csv`, `df_apple.csv`) sourced from publicly available historical price records. OLS example inspired by foundational numerical methods teaching materials.
+Notebook structure and exercises adapted from the Data-X open curriculum. Stock data (`df_google.csv`, `df_apple.csv`) sourced from publicly available historical price records. OLS example inspired by foundational numerical methods teaching materials.
 
 ---
 
