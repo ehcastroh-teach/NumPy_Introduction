@@ -127,28 +127,31 @@ The homework reinforces all four areas in sequence: building and reshaping array
 
 ## How to Run
 
+Prerequisites: [Nix](https://nixos.org/download) with flakes enabled.
+
+This repo's Python environment is fully project-local - a `flake.nix` devShell provides Python and `uv`, and `uv` installs every dependency pinned in `pyproject.toml`/`uv.lock` into a `.venv` inside this directory. Nothing is installed system-wide.
+
 ```bash
 # 1. Clone this repository
 git clone https://github.com/ehcastroh-teach/NumPy_Introduction.git
 cd NumPy_Introduction
 
-# 2. (Recommended) Create and activate a virtual environment
-python -m venv .venv
-source .venv/bin/activate   # On Windows: .venv\Scripts\activate
+# 2. Enter the project's dev shell - this also runs `uv sync` automatically
+# the first time, creating .venv with every pinned dependency installed
+nix develop
 
-# 3. Install dependencies
-pip install -r requirements.txt
+# 3. Launch JupyterLab
+uv run jupyter lab
 
-# 4. Launch JupyterLab
-jupyter lab
-
-# 5. Open the main notebook and run all cells top to bottom:
+# 4. Open the main notebook and run all cells top to bottom:
 #    01_intro_numerical_analysis_using_numpy.ipynb
 #    Kernel --> Restart Kernel and Run All Cells
 
-# 6. After completing the main notebook, open and attempt the homework:
+# 5. After completing the main notebook, open and attempt the homework:
 #    assets/homeworks/intro_numerical_analysis_using_numpy_homework.ipynb
 ```
+
+If you don't use Nix, any Python 3.12+ environment with `uv` installed works the same way: run `uv sync` in place of `nix develop` and use the `uv run ...` commands above unchanged.
 
 ---
 
