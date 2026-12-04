@@ -6,6 +6,8 @@
 
 NumPy is the numerical computing backbone of Python's data science and machine learning ecosystem. This repository teaches you how to create, manipulate, and operate on NumPy arrays - the foundational skill required before working with Pandas, Matplotlib, Scikit-Learn, TensorFlow, or PyTorch. You will progress from basic array construction through indexing, boolean masking, and element-wise math, then apply everything to a real stock-price dataset and implement an ordinary least squares predictor entirely in NumPy, with no ML library required.
 
+Open `01_intro_numerical_analysis_using_numpy.ipynb` first, then the homework in `assets/homeworks/`. You can read the notebooks on GitHub without installing anything.
+
 ---
 
 ## Learning Objectives
@@ -36,7 +38,7 @@ By the end of this material, you will be able to:
 | `assets/data/df_google.csv` | CSV | Google daily stock prices (open, high, low, close, volume) for calendar year 2018 |
 | `assets/data/df_apple.csv` | CSV | Apple daily stock prices (open, high, low, close, volume) for calendar year 2018 |
 | `assets/data/storage.csv` | CSV | Two-column synthetic dataset (columns `a` and `b`) used for array operation demonstrations |
-| `requirements.txt` | Config | Pinned minimum versions for NumPy, Matplotlib, Pandas, and JupyterLab |
+| `pyproject.toml` / `uv.lock` | Config | Pinned dependencies; install with `uv sync` |
 | `assets/content/images/` | Images | Diagrams and visual aids referenced inline in the notebooks |
 
 ---
@@ -47,7 +49,7 @@ By the end of this material, you will be able to:
 Clone repo
     |
     v
-Install dependencies (requirements.txt)
+Install dependencies (uv sync)
     |
     v
 Open 01_intro_numerical_analysis_using_numpy.ipynb
