@@ -3,6 +3,7 @@ name = "numpy-introduction"
 version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.12"
+license = "MIT"
 dependencies = [
     "jupyterlab>=4.0",
     "matplotlib>=3.7",

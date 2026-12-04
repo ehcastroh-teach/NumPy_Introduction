@@ -188,7 +188,13 @@ If you don't use Nix, any Python 3.12+ environment with `uv` installed works the
 
 ## Credits and Acknowledgements
 
-Notebook structure and exercises adapted from the Data-X open curriculum. Stock data (`df_google.csv`, `df_apple.csv`) sourced from publicly available historical price records. OLS example inspired by foundational numerical methods teaching materials.
+Stock data (`df_google.csv`, `df_apple.csv`) sourced from publicly available historical price records. OLS example inspired by foundational numerical methods teaching materials.
+
+---
+
+## License
+
+Code is licensed under MIT (see `LICENSE`). Lesson text, diagrams and images are licensed under CC BY 4.0 (see `LICENSE-CONTENT`). Third-party data and materials stay under their original terms, noted in Credits.
 
 ---
 
