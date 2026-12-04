@@ -192,6 +192,8 @@ If you don't use Nix, any Python 3.12+ environment with `uv` installed works the
 
 Stock data (`df_google.csv`, `df_apple.csv`) sourced from publicly available historical price records. OLS example inspired by foundational numerical methods teaching materials.
 
+Developed in connection with UC Berkeley Data-X; the stock price CSVs in `assets/data/` (`df_google.csv`, `df_apple.csv`) originate from the Data-X course materials.
+
 ---
 
 ## License
